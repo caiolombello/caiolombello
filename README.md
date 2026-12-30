@@ -10,6 +10,10 @@
   <a href="https://www.credly.com/users/caiolombello">📜 Credly</a>
 </p>
 
+<p align="center">
+  <a href="https://www.abuseipdb.com/user/298132"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.abuseipdb.com/contributor/298132.svg?theme=dark"><img src="https://www.abuseipdb.com/contributor/298132.svg" alt="Endereços IP que denunciei no AbuseIPDB" width="160" height="40"></picture></a>
+</p>
+
 ---
 
 ### 🛠️ Stack
